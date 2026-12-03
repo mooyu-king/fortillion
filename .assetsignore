@@ -1,0 +1,16 @@
+.git
+.github
+.wrangler
+.assetsignore
+.gitignore
+.fortillion
+.env*
+.dev.vars*
+node_modules
+wrangler.jsonc
+README*
+HANDOFF.md
+AGENTS.md
+PROJECT_NOTES.md
+PRD.md
+*.log

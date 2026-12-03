@@ -1,0 +1,11 @@
+{
+  "id": "/",
+  "name": "Fortillion",
+  "short_name": "Fortillion",
+  "description": "Free online recall trivia.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#f7f7fa",
+  "background_color": "#f7f7fa"
+}
