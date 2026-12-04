@@ -1,7 +1,7 @@
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
-  Content-Security-Policy: default-src 'self'; script-src 'self' https://data.1back.link; connect-src 'self' https://data.1back.link; img-src 'self' data:; style-src 'self'; frame-src https://crowdict.com; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://data.1back.link; connect-src 'self' https://data.1back.link; img-src 'self' data:; style-src 'self'; frame-src https://crowdict.com https://kegillion.games; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'
   X-Frame-Options: DENY
 
 /sw.js

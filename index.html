@@ -24,9 +24,9 @@
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48 64x64" href="/fortillion-favicon.ico">
   <link rel="apple-touch-icon" sizes="180x180" href="/fortillion-apple-touch.png">
-  <link rel="stylesheet" href="/assets/site.css?v=1d6c915956d0">
+  <link rel="stylesheet" href="/assets/site.css?v=d0b0c180db73">
   <script defer data-domain="fortillion.app" data-api="https://data.1back.link/api/send" src="https://data.1back.link/js/app.js"></script>
-  <script type="module" src="/assets/site.mjs?v=1d6c915956d0"></script>
+  <script type="module" src="/assets/site.mjs?v=d0b0c180db73"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -34,36 +34,56 @@
     <div class="wrap header-inner">
       <a class="wordmark" href="/"><img src="/fortillion-logo.webp" width="32" height="32" alt=""><span>Fortillion<span class="brand-period" aria-hidden="true">.</span></span></a>
       <nav aria-label="Main navigation">
-        <a href="/#guide">How to play</a><a href="/#faq">FAQ</a>
+        <a href="#guide">How to play</a><a href="#faq">FAQ</a>
+        <details class="play-more-menu">
+          <summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg> <span>Play More</span></summary>
+          <div class="play-more-links"><a href="/kegillion/"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l10-6.5z"/></svg>Kegillion</a><a href="/" aria-current="page"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l10-6.5z"/></svg>Fortillion</a></div>
+        </details>
       </nav>
       <div class="header-actions">
-        <a class="button header-play" href="/#play" aria-label="Play quiz" title="Play quiz"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l10-6.5z"/></svg> <span>Play</span></a>
+        <a class="button header-play" href="#play" aria-label="Play quiz" title="Play quiz"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l10-6.5z"/></svg> <span>Play</span></a>
         <button class="button install" type="button" id="install-open" aria-label="Install App" title="Install App"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg> <span>Install App</span></button>
       </div>
     </div>
   </header>
+  <section class="wrap game-updates" aria-label="Game updates"><div class="update-window"><div class="update-track"><div class="update-group" ><a href="/kegillion/" target="_blank" rel="noopener noreferrer" ><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 9.5 9.5 2 12l7.5 2.5L12 22l2.5-7.5L22 12l-7.5-2.5z"/></svg><span>Kegillion · New campus trivia page</span><span class="sr-only"> (opens in a new tab)</span></a></div><div class="update-group" aria-hidden="true"><a href="/kegillion/" target="_blank" rel="noopener noreferrer" tabindex="-1"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 9.5 9.5 2 12l7.5 2.5L12 22l2.5-7.5L22 12l-7.5-2.5z"/></svg><span>Kegillion · New campus trivia page</span><span class="sr-only"> (opens in a new tab)</span></a></div></div></div><button class="icon-button" type="button" data-update-toggle aria-label="Pause updates" title="Pause updates" aria-pressed="false" hidden><span data-pause-icon><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5v14m6-14v14"/></svg></span><span data-play-icon hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l10-6.5z"/></svg></span></button></section>
   <main id="main">
     <section class="intro wrap" aria-labelledby="page-title">
       <h1 id="page-title">Fortillion<span>.</span></h1>
       <p>Play Fortnite Krillion free online on Fortillion. Type your answers to ten timed Fortnite trivia prompts from Crowdict.</p>
     </section>
-    <section id="play" class="wrap game-section" aria-label="Play Fortnite Krillion">
-      <div class="game-panel" id="game-player">
-        <div class="game-toolbar">
-          <p>Fortnite Krillion by Crowdict</p>
-          <div class="game-tools">
-            <button class="icon-button" id="game-fullscreen" type="button" aria-label="Enter full screen" title="Enter full screen" aria-pressed="false" hidden>
-              <span data-enter-fullscreen><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg></span><span data-exit-fullscreen hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h5V4m11 5h-5V4M9 20v-5H4m11 5v-5h5"/></svg></span>
-            </button>
-            <a class="icon-button" href="https://crowdict.com/fortnite-krillion" target="_blank" rel="noopener noreferrer"
-              aria-label="Open the game in a new tab" title="Open the game in a new tab"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 4h7v7m0-7-9 9m7 0v7H4V6h7"/></svg></a>
-          </div>
-        </div>
-        <div class="game-viewport">
-          <iframe src="https://crowdict.com/embed/fortnite-krillion" title="Fortnite Krillion trivia game by Crowdict" allow="fullscreen" allowfullscreen></iframe>
+    <section id="play" class="wrap game-section" aria-label="Play Fortillion">
+    <div class="game-panel" id="game-player">
+      <div class="game-toolbar">
+        <p>Fortnite Krillion by Crowdict</p>
+        <div class="game-tools">
+          <button class="icon-button" id="game-fullscreen" type="button" aria-label="Enter full screen" title="Enter full screen" aria-pressed="false" hidden>
+            <span data-enter-fullscreen><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg></span><span data-exit-fullscreen hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h5V4m11 5h-5V4M9 20v-5H4m11 5v-5h5"/></svg></span>
+          </button>
+          <a class="icon-button" href="https://crowdict.com/fortnite-krillion" target="_blank" rel="noopener noreferrer"
+            aria-label="Open the game in a new tab" title="Open the game in a new tab"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 4h7v7m0-7-9 9m7 0v7H4V6h7"/></svg></a>
         </div>
       </div>
-    </section>
+      <div class="game-viewport">
+        <iframe src="https://crowdict.com/embed/fortnite-krillion" title="Fortnite Krillion trivia game by Crowdict" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+    <section class="wrap game-shelf" aria-labelledby="play-more-heading">
+    <h2 id="play-more-heading">Play More</h2>
+    <div class="game-card-grid">
+      <a class="game-card" href="/kegillion/">
+        <img src="/assets/fortillion-kegillion-campus.webp" alt="Illustrated campus quad with paths, trees and brick buildings" loading="lazy" decoding="async">
+        <div class="game-card-copy"><h3>Kegillion</h3><p>Seven campus trivia questions in Daily or Practice.</p></div>
+        <span class="game-card-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l10-6.5z"/></svg></span>
+      </a>
+      <a class="game-card" href="/">
+        <img src="/assets/fortillion-question-cards.webp" alt="Violet question tile stacked above ivory answer cards" loading="lazy" decoding="async">
+        <div class="game-card-copy"><h3>Fortillion</h3><p>Ten timed Fortnite clues with Rare and Crowd scoring.</p></div>
+        <span class="game-card-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l10-6.5z"/></svg></span>
+      </a>
+    </div>
+  </section>
     <section id="guide" class="wrap section" aria-labelledby="guide-title">
       <div class="section-heading">
         <div><h2 id="guide-title">How to play Fortnite Krillion on Fortillion</h2><p>Choose Rare or Crowd, pick solo play, and type one answer that fits the first clue.</p></div>

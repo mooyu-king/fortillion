@@ -9,6 +9,67 @@ let offer;
 
 const player = document.getElementById('game-player');
 const fullscreen = document.getElementById('game-fullscreen');
+const start = player?.querySelector('[data-game-start]');
+if (start) {
+  const cover = player.querySelector('[data-game-cover]');
+  const template = player.querySelector('[data-game-template]');
+  const gameStatus = player.querySelector('[data-game-status]');
+  let loading = false;
+  start.addEventListener('click', (event) => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    if (loading) return;
+    loading = true;
+    start.setAttribute('aria-disabled', 'true');
+    gameStatus.hidden = false;
+    gameStatus.textContent = 'Opening Kegillion…';
+    const frame = template.content.firstElementChild.cloneNode(true);
+    const timer = setTimeout(() => {
+      frame.remove();
+      loading = false;
+      start.removeAttribute('aria-disabled');
+      gameStatus.textContent = 'The game is taking too long. Try again or use the new-tab icon.';
+    }, 12000);
+    frame.addEventListener('load', () => {
+      if (!frame.isConnected) return;
+      clearTimeout(timer);
+      const moveFocus = document.activeElement === start;
+      cover.remove();
+      gameStatus.hidden = true;
+      if (moveFocus) frame.focus({ preventScroll: true });
+    }, { once: true });
+    frame.src = frame.dataset.gameUrl;
+    cover.before(frame);
+  });
+}
+
+const more = document.querySelector('.play-more-menu');
+if (more) {
+  document.addEventListener('click', (event) => {
+    if (more.open && !more.contains(event.target)) more.open = false;
+  });
+  more.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && more.open) {
+      more.open = false;
+      more.querySelector('summary').focus();
+    }
+  });
+}
+
+const updateToggle = document.querySelector('[data-update-toggle]');
+if (updateToggle) {
+  updateToggle.hidden = false;
+  updateToggle.addEventListener('click', () => {
+    const paused = updateToggle.closest('.game-updates').classList.toggle('updates-paused');
+    const label = paused ? 'Resume updates' : 'Pause updates';
+    updateToggle.setAttribute('aria-pressed', String(paused));
+    updateToggle.setAttribute('aria-label', label);
+    updateToggle.title = label;
+    updateToggle.querySelector('[data-pause-icon]').hidden = paused;
+    updateToggle.querySelector('[data-play-icon]').hidden = !paused;
+  });
+}
+
 if (player?.requestFullscreen && document.fullscreenEnabled && fullscreen) {
   fullscreen.hidden = false;
   fullscreen.addEventListener('click', async () => {

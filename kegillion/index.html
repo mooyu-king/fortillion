@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7fa">
+  <title>Kegillion — Play the Free Campus Quiz Online</title>
+  <meta name="description" content="Play Kegillion free online. Try seven campus trivia questions in Daily or Practice, choose Rare or Popular, and learn how your answers score.">
+  <link rel="canonical" href="https://fortillion.app/kegillion/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Fortillion">
+  <meta property="og:title" content="Kegillion — Play the Free Campus Quiz Online">
+  <meta property="og:description" content="Play Kegillion free online. Try seven campus trivia questions in Daily or Practice, choose Rare or Popular, and learn how your answers score.">
+  <meta property="og:url" content="https://fortillion.app/kegillion/">
+  <meta property="og:image" content="https://fortillion.app/assets/fortillion-kegillion-campus.webp">
+  <meta property="og:image:type" content="image/webp">
+  <meta property="og:image:width" content="1440">
+  <meta property="og:image:height" content="810">
+  <meta property="og:image:alt" content="Illustrated campus quad with paths, trees and brick buildings">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://fortillion.app/assets/fortillion-kegillion-campus.webp">
+  <meta name="twitter:image:alt" content="Illustrated campus quad with paths, trees and brick buildings">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","name":"Kegillion","url":"https://fortillion.app/kegillion/","image":"https://fortillion.app/assets/fortillion-kegillion-campus.webp","genre":"Trivia","gamePlatform":"Web browser"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Kegillion free to play?","acceptedAnswer":{"@type":"Answer","text":"Yes. Play the embedded campus quiz in your browser. Kegillion says there are no player accounts."}},{"@type":"Question","name":"How many questions are in Kegillion?","acceptedAnswer":{"@type":"Answer","text":"Daily uses seven questions. Practice lets you run a separate round with an optional timer."}},{"@type":"Question","name":"What do Rare and Popular mean?","acceptedAnswer":{"@type":"Answer","text":"Rare favors less familiar accepted answers and lower totals. Popular favors familiar accepted answers and higher totals. These scores use editorial estimates."}},{"@type":"Question","name":"Will changing mode give me a different Daily?","acceptedAnswer":{"@type":"Answer","text":"Rare and Popular use the same Daily questions for the chosen topic and Eastern calendar date. Each mode changes how responses score."}},{"@type":"Question","name":"Can I get another try after an answer is refused?","acceptedAnswer":{"@type":"Answer","text":"Yes, you can try another response while the question is still open. In a timed round, watch the remaining time."}},{"@type":"Question","name":"Does my character affect my points?","acceptedAnswer":{"@type":"Answer","text":"The character choice changes presentation. Kegillion applies the same answer and score rules to every avatar."}},{"@type":"Question","name":"Why is my progress different in a new tab?","acceptedAnswer":{"@type":"Answer","text":"The browser controls storage. A third-party frame, a separate browser profile, and a private window can have different storage access. You can continue with the original player using the open-in-new-tab control."}},{"@type":"Question","name":"Can I see a global leaderboard here?","acceptedAnswer":{"@type":"Answer","text":"The embedded Kegillion edition shows your results and recap. Its illustrated podium and familiarity values describe the game’s editorial scoring."}}]}]}</script>
+  <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48 64x64" href="/fortillion-favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/fortillion-apple-touch.png">
+  <link rel="stylesheet" href="/assets/site.css?v=d0b0c180db73">
+  <script defer data-domain="fortillion.app" data-api="https://data.1back.link/api/send" src="https://data.1back.link/js/app.js"></script>
+  <script type="module" src="/assets/site.mjs?v=d0b0c180db73"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="/"><img src="/fortillion-logo.webp" width="32" height="32" alt=""><span>Fortillion<span class="brand-period" aria-hidden="true">.</span></span></a>
+      <nav aria-label="Main navigation">
+        <a href="#guide">How to play</a><a href="#faq">FAQ</a>
+        <details class="play-more-menu">
+          <summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg> <span>Play More</span></summary>
+          <div class="play-more-links"><a href="/kegillion/" aria-current="page"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l10-6.5z"/></svg>Kegillion</a><a href="/"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l10-6.5z"/></svg>Fortillion</a></div>
+        </details>
+      </nav>
+      <div class="header-actions">
+        <a class="button header-play" href="#play" aria-label="Play quiz" title="Play quiz"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l10-6.5z"/></svg> <span>Play</span></a>
+        <button class="button install" type="button" id="install-open" aria-label="Install App" title="Install App"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg> <span>Install App</span></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+      <section class="intro wrap" aria-labelledby="page-title">
+        <h1 id="page-title">Kegillion<span>.</span></h1>
+        <p>Play Kegillion free online. Type answers to seven campus trivia questions and choose whether familiar or unusual picks score better.</p>
+      </section>
+      <section id="play" class="wrap game-section" aria-label="Play Kegillion">
+    <div class="game-panel" id="game-player">
+      <div class="game-toolbar">
+        <p>Kegillion · Campus Commons</p>
+        <div class="game-tools">
+          <button class="icon-button" id="game-fullscreen" type="button" aria-label="Enter full screen" title="Enter full screen" aria-pressed="false" hidden>
+            <span data-enter-fullscreen><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg></span><span data-exit-fullscreen hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h5V4m11 5h-5V4M9 20v-5H4m11 5v-5h5"/></svg></span>
+          </button>
+          <a class="icon-button" href="https://kegillion.games/play/" target="_blank" rel="noopener noreferrer"
+            aria-label="Open the game in a new tab" title="Open the game in a new tab"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 4h7v7m0-7-9 9m7 0v7H4V6h7"/></svg></a>
+        </div>
+      </div>
+      <div class="game-viewport">
+        <div data-game-cover class="game-cover"><img src="/assets/fortillion-kegillion-campus.webp" alt="Illustrated campus quad with paths, trees and brick buildings"><a class="button primary" href="https://kegillion.games/play/" data-game-start><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l10-6.5z"/></svg> Play Kegillion</a></div><template data-game-template><iframe data-game-url="https://kegillion.games/play/" title="Kegillion Campus Commons trivia game" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></template>
+      </div>
+      <p class="game-status" data-game-status role="status" hidden></p>
+    </div>
+  </section>
+      <section class="wrap game-shelf" aria-labelledby="play-more-heading">
+    <h2 id="play-more-heading">Play More</h2>
+    <div class="game-card-grid">
+      <a class="game-card" href="/kegillion/">
+        <img src="/assets/fortillion-kegillion-campus.webp" alt="Illustrated campus quad with paths, trees and brick buildings" loading="lazy" decoding="async">
+        <div class="game-card-copy"><h3>Kegillion</h3><p>Seven campus trivia questions in Daily or Practice.</p></div>
+        <span class="game-card-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l10-6.5z"/></svg></span>
+      </a>
+      <a class="game-card" href="/">
+        <img src="/assets/fortillion-question-cards.webp" alt="Violet question tile stacked above ivory answer cards" loading="lazy" decoding="async">
+        <div class="game-card-copy"><h3>Fortillion</h3><p>Ten timed Fortnite clues with Rare and Crowd scoring.</p></div>
+        <span class="game-card-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l10-6.5z"/></svg></span>
+      </a>
+    </div>
+  </section>
+      <article class="wrap section game-guide" id="guide" aria-labelledby="guide-title">
+        <div class="section-heading">
+          <h2 id="guide-title">How to play Kegillion</h2>
+          <a class="button secondary" href="#play"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l10-6.5z"/></svg> Play Kegillion</a>
+        </div>
+        <p>Begin on the campus quad. Kegillion opens with a setup screen where you choose a scoring direction, a session, a topic, and a character. The quiz then gives you a category or a clue and waits for a typed response. Familiar names are often enough for a first run. Later, try a topic where you can bring a more specific memory to the same kind of prompt.</p>
+        <p>If you arrived from Fortillion, the shared skill is recalling one name without a menu of options. Kegillion moves that skill to campus conversations and general knowledge. Read the setup labels before starting each run because the length of a session, the timer, and the meaning of a good score shape how you answer.</p>
+
+        <section aria-labelledby="mode-title">
+          <h3 id="mode-title">Rare and Popular in Kegillion</h3>
+          <p>Choose Rare when you want Kegillion to reward a less familiar valid response. Choose Popular to aim for names other people would readily recognize. Every response still has to fit the clue. The game uses an edited familiarity value for the score, so a response can surprise you even when you know it well. The final total follows the direction you chose at setup.</p>
+          <fieldset class="score-example">
+            <legend>Compare a Kegillion answer rated 10</legend>
+            <input type="radio" name="kegillion-score" id="score-rare" checked>
+            <label for="score-rare"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l4-5h10l4 5-9 11zM3 9h18M7 4l5 16 5-16"/></svg> Rare</label>
+            <input type="radio" name="kegillion-score" id="score-popular">
+            <label for="score-popular"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c4 4 6 7 6 11a6 6 0 1 1-12 0c0-2 1-4 3-6 0 3 1 4 2 4 2-2 2-5 1-9Z"/></svg> Popular</label>
+            <p class="score-rare-example">Rare awards the answer 10 points and rates it Very nice. Aim for a lower total.</p>
+            <p class="score-popular-example">Popular awards the same answer 10 points and rates it Keep trying. Aim for a higher total.</p>
+          </fieldset>
+          <p>The example compares one familiarity value from the Kegillion rules. A low number can help in Rare because it signals a less familiar accepted entry. A low number in Popular reflects the same entry but counts against the goal of a high score. When sharing a result, include the mode so a friend can interpret what the total means.</p>
+        </section>
+
+        <section aria-labelledby="daily-title">
+          <h3 id="daily-title">Plan a Kegillion Daily or Practice run</h3>
+          <p>Kegillion Daily draws seven prompts for the topic and the Eastern calendar date. Each prompt gives you 25 seconds. If you want to compare approaches, choose the same topic when replaying the daily set. The Kegillion recap can then help you see which of your choices changed even when the questions stayed the same.</p>
+          <p>Kegillion Practice gives you room to learn a topic with an optional timer. Try it untimed when you are learning the answer style. Add the timer once you are comfortable finding one clear response quickly. Keep your first practice goal modest. Finish the set and notice which clues consumed the most time before worrying about a total.</p>
+          <div class="campus-cast">
+            <figure><img src="/assets/fortillion-kegillion-mia.webp" width="288" height="384" alt="Mia from the Kegillion illustrated campus cast" loading="lazy"><figcaption>Mia welcomes players to the Kegillion campus.</figcaption></figure>
+            <figure><img src="/assets/fortillion-kegillion-avery.webp" width="288" height="384" alt="Illustrated Kegillion avatar Avery" loading="lazy"><figcaption>Avery is a Kegillion character choice.</figcaption></figure>
+          </div>
+          <p>Pick a character you will recognize quickly during the run. In Kegillion the character affects the visual feedback rather than the value assigned to an answer. If two friends are comparing scores, choosing the same mode and topic matters much more than choosing the same avatar.</p>
+        </section>
+
+        <section aria-labelledby="answers-title">
+          <h3 id="answers-title">Turn a Kegillion clue into one answer</h3>
+          <p>First identify what the clue asks you to name. Then check for a qualifier such as a place or a category. In Kegillion, an answer that belongs to the broad subject may still miss that qualifier. Try saying the answer as a clean name before typing. Extra explanations and lists make it harder for the checker to identify your intended entry.</p>
+          <p>In Popular mode, use the name you would expect another player to recognize without a long explanation. In Rare mode, look for an alternative that satisfies the same clue. A better Kegillion Rare guess is specific enough to fit and distinct enough to be less familiar. Guessing at random spends time without improving either part of that decision.</p>
+          <p>If Kegillion refuses a response, use the remaining time for another answer that clearly fits. An omitted entry can still be reasonable, and the game may offer a feedback draft after the round. A useful correction explains why the exact clue admits the answer. Save that discussion for the recap and keep moving while a Daily timer is running.</p>
+        </section>
+
+        <section aria-labelledby="review-title">
+          <h3 id="review-title">Read a Kegillion recap</h3>
+          <p>Review one accepted answer that scored differently from what you expected. Then look at one missed clue and decide whether the issue was recall, spelling, or the scope of the prompt. A Kegillion skip or timeout is recorded as a miss. In Rare it adds a penalty of 101, while in Popular it awards zero. Those outcomes explain why a round can turn on a single clue.</p>
+          <p>Use the results to choose your next Kegillion session. If a prompt caught you on the wording, try a slower practice round. If the input was easy but your score landed far from your goal, try the other scoring direction. The game’s editorial estimates give you a way to compare decisions inside the same version of the quiz.</p>
+          <p>When comparing with a friend, agree on a Kegillion topic and mode before opening your separate rounds. Use the same Daily date so that the prompts line up. At the end, compare the clues where you chose different accepted answers. Kegillion gives you a result to discuss and a useful reason to replay a topic you thought you already knew.</p>
+        </section>
+
+        <section aria-labelledby="help-title">
+          <h3 id="help-title">Open Kegillion when the frame stalls</h3>
+          <p>The Kegillion game window loads from its original host after you select Play. If the frame stays blank, the new-tab icon above it opens the standalone game. A separate tab is also useful on a small display when the on-screen keyboard leaves little room for the question. Browser storage determines whether a previous Kegillion round can resume, so keep the same browser context when continuing a session.</p>
+          <p>The practice choices on this page are here to help you pick a direction for Kegillion. Once you open the actual game, check the currently selected mode in its setup screen before typing your first answer. That small check is especially useful after returning from a guide or moving to the standalone player.</p>
+          <p>For a saved Kegillion Daily, return to the same browser and topic. Start a separate Kegillion Practice session when you want to experiment with timing or review another subject without confusing the two results.</p>
+        </section>
+      </article>
+      <section id="faq" class="wrap section faq" aria-labelledby="faq-title">
+        <div class="section-heading"><h2 id="faq-title">Kegillion FAQ</h2>
+          <a class="button secondary" href="#play"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l10-6.5z"/></svg> Play game</a></div>
+        <div class="faq-items"><details><summary><span>Is Kegillion free to play?</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12h12m-6-6v12"/></svg></summary><p>Yes. Play the embedded campus quiz in your browser. Kegillion says there are no player accounts.</p></details><details><summary><span>How many questions are in Kegillion?</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12h12m-6-6v12"/></svg></summary><p>Daily uses seven questions. Practice lets you run a separate round with an optional timer.</p></details><details><summary><span>What do Rare and Popular mean?</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12h12m-6-6v12"/></svg></summary><p>Rare favors less familiar accepted answers and lower totals. Popular favors familiar accepted answers and higher totals. These scores use editorial estimates.</p></details><details><summary><span>Will changing mode give me a different Daily?</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12h12m-6-6v12"/></svg></summary><p>Rare and Popular use the same Daily questions for the chosen topic and Eastern calendar date. Each mode changes how responses score.</p></details><details><summary><span>Can I get another try after an answer is refused?</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12h12m-6-6v12"/></svg></summary><p>Yes, you can try another response while the question is still open. In a timed round, watch the remaining time.</p></details><details><summary><span>Does my character affect my points?</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12h12m-6-6v12"/></svg></summary><p>The character choice changes presentation. Kegillion applies the same answer and score rules to every avatar.</p></details><details><summary><span>Why is my progress different in a new tab?</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12h12m-6-6v12"/></svg></summary><p>The browser controls storage. A third-party frame, a separate browser profile, and a private window can have different storage access. You can continue with the original player using the open-in-new-tab control.</p></details><details><summary><span>Can I see a global leaderboard here?</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12h12m-6-6v12"/></svg></summary><p>The embedded Kegillion edition shows your results and recap. Its illustrated podium and familiarity values describe the game’s editorial scoring.</p></details></div>
+      </section>
+    </main>
+  <dialog id="install-dialog" aria-labelledby="install-title">
+    <div class="dialog-top">
+      <h2 id="install-title">Install Fortillion</h2>
+      <form method="dialog"><button class="icon-button" aria-label="Close install help" title="Close"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M18 6 6 18"/></svg></button></form>
+    </div>
+    <p id="install-help">On iPhone or iPad, open Share and choose Add to Home Screen. On other devices, check your browser menu for Install or Add to home screen, or bookmark this page.</p>
+    <div class="controls">
+      <button class="button primary" id="install-native" type="button" hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg> Install App</button>
+      <button class="button secondary" id="install-copy" type="button"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg> Copy site link</button>
+    </div>
+    <input id="install-link" aria-label="Fortillion site link" value="https://fortillion.app/" readonly hidden>
+    <p id="install-status" class="inline-status" role="status"></p>
+  </dialog>
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-main">
+        <div><a class="wordmark" href="/"><img src="/fortillion-logo.webp" width="32" height="32" alt=""><span>Fortillion<span class="brand-period" aria-hidden="true">.</span></span></a>
+          <p>A guide to free Fortnite trivia and a place to play Crowdict’s embedded game.</p>
+        </div>
+        <div class="footer-links">
+          <nav aria-label="Explore"><h2>Explore</h2><ul><li><a href="/#play">Play Fortillion</a></li><li><a href="/#guide">How to play</a></li></ul></nav>
+          <nav aria-label="Resources"><h2>Resources</h2><ul><li><a href="/#practice">Practice questions</a></li><li><a href="/#community">Community answers</a></li><li><a href="/#review">Answer review</a></li><li><a href="/#faq">FAQ</a></li></ul></nav>
+          <nav aria-label="Contact &amp; Info"><h2>Contact &amp; Info</h2><ul><li><a href="/about/">About Us</a></li><li><a href="/privacy/">Privacy Policy</a></li><li><a href="/contact/">Contact</a></li><li><a href="/terms/">Terms of Service</a></li></ul></nav>
+        </div>
+      </div>
+      <p class="copyright">© 2026 fortillion.app</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -23,9 +23,9 @@
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48 64x64" href="/fortillion-favicon.ico">
   <link rel="apple-touch-icon" sizes="180x180" href="/fortillion-apple-touch.png">
-  <link rel="stylesheet" href="/assets/site.css?v=1d6c915956d0">
+  <link rel="stylesheet" href="/assets/site.css?v=d0b0c180db73">
   <script defer data-domain="fortillion.app" data-api="https://data.1back.link/api/send" src="https://data.1back.link/js/app.js"></script>
-  <script type="module" src="/assets/site.mjs?v=1d6c915956d0"></script>
+  <script type="module" src="/assets/site.mjs?v=d0b0c180db73"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -34,6 +34,10 @@
       <a class="wordmark" href="/"><img src="/fortillion-logo.webp" width="32" height="32" alt=""><span>Fortillion<span class="brand-period" aria-hidden="true">.</span></span></a>
       <nav aria-label="Main navigation">
         <a href="/#guide">How to play</a><a href="/#faq">FAQ</a>
+        <details class="play-more-menu">
+          <summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg> <span>Play More</span></summary>
+          <div class="play-more-links"><a href="/kegillion/"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l10-6.5z"/></svg>Kegillion</a><a href="/"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l10-6.5z"/></svg>Fortillion</a></div>
+        </details>
       </nav>
       <div class="header-actions">
         <a class="button header-play" href="/#play" aria-label="Play quiz" title="Play quiz"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l10-6.5z"/></svg> <span>Play</span></a>
@@ -42,12 +46,13 @@
     </div>
   </header>
   <main id="main" class="legal"><h1>Privacy Policy</h1>
-      <p>Fortillion publishes a guide and embeds Crowdict’s Fortnite Krillion game. The browser connects to Crowdict when it loads the game frame.</p>
+      <p>Fortillion publishes guides and embeds games from Crowdict and Kegillion. Your browser connects to the relevant game provider when its frame loads.</p>
       <h2>Embedded gameplay</h2>
       <p>Crowdict operates the frame and handles gameplay inputs, scores and related activity under its <a href="https://crowdict.com/privacy">privacy notice</a>. Its services may receive browser and network information when the frame loads. If you choose a sharing or leaderboard feature, review how Crowdict uses the information you provide.</p>
+      <p>The campus quiz is hosted by Kegillion. Its player may keep session or result data in browser storage, subject to your browser settings. See the <a href="https://kegillion.games/privacy/">Kegillion Privacy Policy</a> for its data handling.</p>
       <h2>Traffic and installation</h2>
       <p>We use Plausible analytics through data.1back.link to understand page visits and general site use, including installation interactions. Analytics requests may include network and browser information.</p>
-      <p>The optional app installation and service worker can store Fortillion’s public assets and an offline information page on your device. The Crowdict game requires a connection. You can clear device-side cookies and cached assets through your browser settings.</p>
+      <p>The optional app installation and service worker can store Fortillion’s public assets and an offline information page on your device. Embedded games require a connection. You can clear device-side cookies and cached assets through your browser settings.</p>
       <h2>Privacy questions</h2>
       <p>Email <a href="mailto:mooyuking@gmail.com">mooyuking@gmail.com</a> with requests about Fortillion. For privacy questions about gameplay, use the contact information in Crowdict’s notice.</p><a class="button primary" href="/#play"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l10-6.5z"/></svg> Play Fortillion</a></main>
   <dialog id="install-dialog" aria-labelledby="install-title">
