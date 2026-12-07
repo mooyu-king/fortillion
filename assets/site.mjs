@@ -22,7 +22,7 @@ if (start) {
     loading = true;
     start.setAttribute('aria-disabled', 'true');
     gameStatus.hidden = false;
-    gameStatus.textContent = 'Opening Kegillion…';
+    gameStatus.textContent = 'Opening ' + player.dataset.gameName + '…';
     const frame = template.content.firstElementChild.cloneNode(true);
     const timer = setTimeout(() => {
       frame.remove();
