@@ -1,5 +1,5 @@
 
-const name = 'fortillion-d0b0c180db73';
+const name = 'fortillion-a00bad64d8ee';
 const routes = ["/","/kegillion/","/about/","/privacy/","/contact/","/terms/"];
 const assets = ["/assets/fortillion-answer-review.webp","/assets/fortillion-community-results.webp","/assets/fortillion-island-compass.webp","/assets/fortillion-kegillion-avery.webp","/assets/fortillion-kegillion-campus.webp","/assets/fortillion-kegillion-mia.webp","/assets/fortillion-question-cards.webp","/assets/site.css?v=d0b0c180db73","/assets/site.mjs?v=d0b0c180db73","/manifest.webmanifest","/fortillion-logo.webp","/fortillion-favicon.ico","/fortillion-apple-touch.png","/fortillion-app-192.png","/fortillion-app-512.png","/fortillion-app-maskable-512.png"];
 const offline = '/offline.html';
