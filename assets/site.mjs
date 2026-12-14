@@ -10,7 +10,118 @@ let offer;
 const player = document.getElementById('game-player');
 const fullscreen = document.getElementById('game-fullscreen');
 const start = player?.querySelector('[data-game-start]');
-if (start) {
+if (start && player.hasAttribute('data-marvel')) {
+  const cover = player.querySelector('[data-game-cover]');
+  const message = player.querySelector('[data-game-status]');
+  const exit = player.querySelector('.exit-flight');
+  const label = start.querySelector('span');
+  const origin = 'https://marvelillion.com';
+  const small = matchMedia('(max-width: 725px), (max-height: 500px)');
+  let playing = false;
+  function expand(active) {
+    player.classList.toggle('flight-expanded', active);
+    exit.hidden = !active;
+    if (!active) {
+      player.scrollIntoView({ block: 'center' });
+      fullscreen.focus({ preventScroll: true });
+    }
+  }
+  exit.addEventListener('click', () => expand(false));
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && !exit.hidden) expand(false);
+  });
+  start.addEventListener('click', () => {
+    if (start.disabled || playing) return;
+    start.disabled = true;
+    label.textContent = 'Opening game…';
+    message.hidden = true;
+    const frame = player.querySelector('template').content.firstElementChild.cloneNode(true);
+    frame.tabIndex = -1;
+    const ping = () => frame.contentWindow?.postMessage({ type: 'marvelillion:ping' }, origin);
+    const poll = setInterval(ping, 350);
+    const timeout = setTimeout(() => {
+      stop();
+      frame.remove();
+      start.disabled = false;
+      label.textContent = 'Retry Marvel Krillion';
+      message.textContent = 'Could not reach the game. Retry or play on the official site.';
+      message.hidden = false;
+    }, 22000);
+    function stop() {
+      clearTimeout(timeout);
+      clearInterval(poll);
+      window.removeEventListener('message', receive);
+    }
+    function receive(event) {
+      if (event.origin !== origin || event.source !== frame.contentWindow || event.data?.type !== 'marvelillion:ready') return;
+      stop();
+      playing = true;
+      cover.remove();
+      frame.removeAttribute('tabindex');
+      if (small.matches && !document.fullscreenElement) expand(true);
+      frame.focus({preventScroll:true});
+    }
+    window.addEventListener('message', receive);
+    frame.addEventListener('load', ping, {once:true});
+    frame.src = frame.dataset.gameUrl;
+    cover.before(frame);
+  });
+  label.textContent = 'Play Marvel Krillion';
+  start.disabled = false;
+  fullscreen.hidden = false;
+  fullscreen.addEventListener('click', async () => {
+    if (document.fullscreenElement === player) return document.exitFullscreen();
+    if (player.classList.contains('flight-expanded')) return expand(false);
+    if (document.fullscreenEnabled && player.requestFullscreen) {
+      try { await player.requestFullscreen(); return; } catch { /* Use the in-page view. */ }
+    }
+    expand(true);
+  });
+  const syncSize = () => {
+    const active = player.classList.contains('flight-expanded') || document.fullscreenElement === player;
+    const text = active ? 'Exit full screen' : 'Enter full screen';
+    fullscreen.title = text;
+    fullscreen.setAttribute('aria-label',text);
+    fullscreen.setAttribute('aria-pressed',String(active));
+    fullscreen.querySelector('[data-enter-fullscreen]').hidden = active;
+    fullscreen.querySelector('[data-exit-fullscreen]').hidden = !active;
+  };
+  new MutationObserver(syncSize).observe(player,{attributes:true,attributeFilter:['class']});
+  document.addEventListener('fullscreenchange',syncSize);
+  const drill = document.querySelector('.flight-drill');
+  const prompts = [
+    [drill.querySelector('[data-prompt]').textContent,0,'Tony Stark is the person. Iron Man is the identity.'],
+    ['Where is the metal vibranium mined in Black Panther?',2,'Wakanda is a place. Vibranium is already given in the clue.'],
+    ['What does Steve Rogers carry to block an attack?',1,'The shield is an object. The clue already names its owner.'],
+  ];
+  let i = 0;
+  const choices = [...drill.querySelectorAll('[data-pick]')];
+  const next = drill.querySelector('[data-next]');
+  const reset = drill.querySelector('[data-reset]');
+  const response = drill.querySelector('[data-response]');
+  function show(index) {
+    i = index;
+    drill.querySelector('[data-prompt]').textContent = prompts[i][0];
+    response.textContent = 'Clue ' + (i+1) + ' of 3 · Choose a category.';
+    next.hidden = reset.hidden = true;
+    choices.forEach(b => { b.disabled = false; b.removeAttribute('data-verdict'); });
+    choices[0].focus({preventScroll:true});
+  }
+  choices.forEach((b,index) => b.addEventListener('click', () => {
+    const correct = index === prompts[i][1];
+    b.dataset.verdict = correct ? 'correct' : 'again';
+    response.textContent = correct ? 'Correct! ' + prompts[i][2] : 'Try again. Look at the opening question word and the noun it asks for.';
+    if (correct) {
+      choices.forEach(choice => { choice.disabled = true; });
+      const advance = i === prompts.length - 1 ? reset : next;
+      advance.hidden = false;
+      advance.focus({preventScroll:true});
+    }
+  }));
+  next.addEventListener('click', () => show(i+1));
+  reset.addEventListener('click', () => show(0));
+}
+if (start && !player.hasAttribute('data-marvel')) {
   const cover = player.querySelector('[data-game-cover]');
   const template = player.querySelector('[data-game-template]');
   const gameStatus = player.querySelector('[data-game-status]');
@@ -70,7 +181,7 @@ if (updateToggle) {
   });
 }
 
-if (player?.requestFullscreen && document.fullscreenEnabled && fullscreen) {
+if (!player?.hasAttribute('data-marvel') && player?.requestFullscreen && document.fullscreenEnabled && fullscreen) {
   fullscreen.hidden = false;
   fullscreen.addEventListener('click', async () => {
     try {

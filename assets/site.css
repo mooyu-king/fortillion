@@ -245,3 +245,83 @@ dialog input { margin-top: 12px; }
   .christmas-intro p { margin-top: 4px; font-size: .875rem; }
   .christmas-intro + .game-section .game-toolbar { padding-block: 2px; }
 }
+
+/* Marvel Krillion */
+.news-tag, .flight-label { font-size: .76rem; font-weight: 800; letter-spacing: .08em; }
+.news-tag { background: #4a28bc; color: white; border-radius: 8px; padding: 3px 9px; margin-right: 4px; animation: news-hop 3s ease-in-out infinite; }
+@keyframes news-hop { 0%,18%,100% {transform: translateY(0)} 9% {transform:translateY(-3px)} }
+@media (prefers-reduced-motion: reduce) { .news-tag { animation:none; } }
+.update-group .marvel-update { color: #4629b6; font-weight: 770; }
+.partner-update { border-radius: 26px 26px 0 0; width: 100%; padding-inline: 10px; background: #1c1740; border:0; }
+.partner-update .marvel-update, .partner-update button { color: white; }
+.partner-update :focus-visible { outline-color: #f8c95d; outline-offset: -3px; }
+.marvel-intro { padding-block: 12px; }
+.marvel-intro h1 { letter-spacing:-.055em; font-size:clamp(2rem,4vw,3rem); }
+.marvel-intro h1 span { color:#5738cb; }
+[data-marvel] .game-cover button { background:#fff; color:#2a165e; border-color:white; }
+[data-marvel] .game-cover button:hover { background:#ede7ff; }
+[data-marvel] .game-cover { z-index:1; }
+[data-marvel] .game-cover button:disabled { cursor:progress; }
+[data-marvel] .game-tools { margin-left:auto; }
+[data-marvel] .partner-site { padding-inline:10px; gap:7px; font-size:.9rem; }
+[data-marvel] .game-toolbar { gap:5px; }
+[data-marvel] .game-status { color:#952134; font-weight:600; }
+[data-marvel].flight-expanded, [data-marvel]:fullscreen { display:flex; flex-direction:column; position:fixed; inset:0; z-index:200; width:100%; height:100dvh; background:#181432; border:0; border-radius:0; padding-top: env(safe-area-inset-top); }
+body:has(.flight-expanded) { overflow:hidden; }
+[data-marvel]:is(.flight-expanded,:fullscreen) .game-toolbar { width:100%; background:white; }
+[data-marvel]:is(.flight-expanded,:fullscreen) .game-viewport { flex:1; width:100%; min-height:0; aspect-ratio:auto; border-radius:0; }
+[data-marvel]:is(.flight-expanded,:fullscreen) .game-cover img { object-fit:contain; }
+.flight-nav,.flight-pair,.flight-drill,.flight-row { display:grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap:18px; align-items:stretch; }
+.flight-nav { max-width:440px; margin-top:18px; gap:10px; }
+.flight-nav .button { padding-inline:6px; font-size:.94rem; }
+.flight-guide { max-width:1000px; }
+.flight-guide > p { font-size:1.17rem; }
+.flight-guide > p a { text-decoration:underline; text-underline-offset:4px; color:var(--violet); font-weight:750; }
+.flight-guide h2 { font-size:clamp(1.5rem,3vw,2rem); letter-spacing:-.04em; }
+.flight-row { grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); align-items:center; gap:clamp(24px,4vw,56px); }
+.flight-row:nth-of-type(3) figure, .flight-row:nth-of-type(6) figure { order:-1; }
+.flight-row img { width:100%; height:auto; border-radius:18px; display:block; }
+.flight-row figcaption { font-size:.91rem; line-height:1.45; margin-top:9px; }
+.flight-guide section { margin-top:40px; }
+.flight-pair { margin-top:18px; }
+.flight-pair > div { background:white; border:1px solid var(--line); padding:22px; border-radius:20px; }
+.flight-drill { background:linear-gradient(125deg,#171533,#392575); border-radius:24px; padding:clamp(16px,3vw,38px); color:white; align-items:center; grid-template-columns: minmax(0,4fr) minmax(0,6fr); }
+.flight-drill h2 { margin-block:10px; letter-spacing:-.045em; font-size:clamp(1.6rem,3vw,2.25rem); }
+.flight-label { color:#ffe0a0; text-transform:uppercase; }
+.flight-drill p { color:#f1edff; }
+.flight-task { padding:clamp(14px,2vw,24px); border-radius:18px; background:#ffffff10; border:1px solid #ffffff30; }
+.flight-options { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; margin-block:14px; }
+.flight-options button { padding-inline:3px; gap:5px; font-size:.92rem; min-height:46px; }
+.flight-options [data-verdict="correct"] { background:#a9f1da; color:#13392f; }
+.flight-options [data-verdict="again"] { background:#ffdbbe; color:#562316; }
+.flight-drill button:focus-visible { outline-color:#ffda77; }
+.flight-drill button:disabled { opacity:1; cursor:default; }
+.flight-drill button:active { transform:scale(.98); }
+.flight-task > button { margin-top:14px; width:100%; }
+.flight-task [data-next] { background:#ffe0a0; border-color:#ffe0a0; color:#221738; }
+@media(max-width:820px) {
+  .flight-row,.flight-drill,.flight-pair { grid-template-columns:minmax(0,1fr); }
+  .flight-row:nth-of-type(3) figure,.flight-row:nth-of-type(6) figure { order:0; }
+  .flight-row figure { width:min(100%,490px); margin:auto; }
+}
+@media(max-width:580px), (max-height:500px) {
+  [data-marvel] .game-toolbar p { display:none; }
+  [data-marvel] .game-toolbar { padding:3px 6px; }
+  [data-marvel] .game-tools { flex:1; }
+  [data-marvel] .partner-site { flex:1; padding-inline:3px; font-size:.82rem; }
+  .flight-options button { flex-direction:column; gap:3px; padding:7px 1px; font-size:.8rem; }
+  .flight-guide > p { font-size:1.03rem; }
+  .flight-options { gap:5px; }
+}
+@media (orientation:landscape) and (max-height:500px) {
+  .marvel-intro { padding-block:4px; }
+  .marvel-intro h1 { font-size:1.6rem; }
+  .marvel-intro, .marvel-intro + .game-section { width:min(520px,calc(100% - 32px),max(325px,calc((100svh - 204px)*16/9))); }
+  [data-marvel]:is(.flight-expanded,:fullscreen) .partner-update { display:none; }
+}
+[data-marvel].flight-expanded #game-fullscreen { display:none; }
+[data-marvel]:is(.flight-expanded,:fullscreen) .partner-update { border-radius:0; }
+@container (max-width: 330px) {
+  .partner-update a.marvel-update { gap:5px; padding-inline:3px 10px; }
+  .partner-update a.marvel-update span:first-of-type { white-space:normal; max-width:175px; line-height:1.24; font-size:.8rem; }
+}
