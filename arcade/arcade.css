@@ -99,3 +99,32 @@ body:has(.arc-full){overflow:hidden}
 @media(max-height:480px){.arc-player:is(.arc-full,:fullscreen) .arc-tools{padding-block:2px}}
 
 #arc-install{width:min(410px,90%);max-height:85dvh;padding:24px;background:var(--apanel);color:var(--aink);border:1px solid var(--aline);border-radius:18px;position:fixed;inset:0;margin:auto}#arc-install p{line-height:1.6;margin:14px 0}#arc-install button{padding:8px 18px;min-height:44px;cursor:pointer}#arc-install::backdrop{background:#060818ad}
+
+.arc-practice .arc-drill{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.arc-practice .arc-drill>:not([data-answer]){grid-column:1/-1}
+.arc-practice .arc-drill button{margin:0;line-height:1.35}
+.arc-practice .arc-drill button svg{flex:none}
+.arc-practice .arc-tools button{min-width:144px}
+.arc-practice .arc-copy p{max-width:76ch}
+.arc-practice .arc-lead p a{padding-inline:4px}
+@media(max-width:560px){
+ .arc-practice .arc-drill{grid-template-columns:1fr;padding:16px}
+ .arc-practice .arc-tools button{min-width:0;flex:1;padding:7px 4px}
+ .arc-practice .arc-lead p{font-size:15px}
+ .arc-practice .arc-copy h2{font-size:24px}
+}
+
+.arc-root .header .wordmark{color:var(--ink,#1a1833)}
+.arc-practice .arc-lead{max-width:960px;margin-inline:auto;padding-bottom:14px}
+.arc-practice .arc-lead h1{margin-bottom:.15em}
+.arc-practice .arc-lead p{margin:0;color:#d8e5ff}
+.arc-practice .arc-lead nav{display:flex;flex-wrap:wrap;gap:0 20px}
+.arc-practice .arc-lead nav a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;color:var(--aac);font-weight:700}
+.arc-practice .arc-lead nav a:hover{text-decoration:underline}
+@media(max-width:480px){.arc-practice .arc-lead nav{gap:0 13px}}
+@media(max-height:450px) and (orientation:landscape){
+ .arc-practice .arc-lead{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:center;justify-content:space-between;padding:6px 0}
+ .arc-practice .arc-lead small,.arc-practice .arc-lead p{display:none}
+ .arc-practice .arc-lead h1{font-size:26px;margin:0}
+ .arc-practice .arc-player:not(:fullscreen):not(.arc-full){max-width:clamp(360px,90dvh,640px)}
+}

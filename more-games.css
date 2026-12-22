@@ -31,3 +31,5 @@ a.rec-card:hover{border-color:var(--aac)}
 .play-more-links,.games-menu ul{max-height:min(62dvh,352px);overflow-y:auto;overscroll-behavior:contain}
 .play-more-links a,.games-menu li a{display:flex;align-items:center;min-height:44px}
 
+
+.header .play-more-links{max-height:min(360px,65dvh);overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable}
